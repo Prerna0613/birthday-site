@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Alles Gute yum Geburstag Domki ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    min-height:100vh;
+    overflow-x:hidden;
+    text-align:center;
+    color:#fff;
+}
+
+.container{
+    padding:40px 20px;
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.subtitle{
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+.photo{
+    width:280px;
+    border-radius:20px;
+    border:5px solid white;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card{
+    max-width:700px;
+    margin:30px auto;
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(10px);
+    padding:25px;
+    border-radius:20px;
+}
+
+button{
+    padding:15px 25px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#ff4f81;
+    font-size:1rem;
+    cursor:pointer;
+    margin-top:20px;
+    font-weight:bold;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#surprise{
+    margin-top:20px;
+    font-size:1.3rem;
+    display:none;
+}
+
+/* Floating hearts */
+.heart{
+    position:fixed;
+    bottom:-20px;
+    color:white;
+    animation:float 8s linear infinite;
+    font-size:24px;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-110vh);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎂 Alles Gute yum Geburstag Domki❤️</h1>
+
+    <p class="subtitle">
+        Heute geht es darum, den wunderbarsten Menschen der Welt zu feiern. ❤️
+    </p>
+
+    <img src="kuchi.jpeg" class="photo" alt="Our Photo">
+
+    <div class="card">
+        <h2>💌 Ein Brief für Dich</h2>
+        <br>
+        <p>
+           Alles Gute zum Geburtstag, mein Schatz. ❤️
+
+Danke für all das Lachen, die Unterstützung und die wunderschönen Erinnerungen, die wir zusammen geschaffen haben.
+
+Du machst meine Tage heller und mein Leben glücklicher. Ich bin so dankbar, dich in meinem Leben zu haben, und ich freue mich darauf, noch viele weitere schöne Momente mit dir zu erleben.
+
+An deinem besonderen Tag wünsche ich dir Gesundheit, Glück, Erfolg und dass all deine Wünsche in Erfüllung gehen.
+
+Du bedeutest mir mehr, als Worte ausdrücken können.
+
+Ich liebe dich von ganzem Herzen. ❤️
+
+     Alles Gute zum Geburtstag!
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>❤️ Gründe, warum ich dich liebe</h2>
+        <br>
+        <p> ❤️ Du bringst mich immer zum Lächeln.</p>
+        <p>❤️ Du machst mein Leben schöner.</p>
+        <p>❤️ Du gibst mir das Gefühl, geliebt zu werden.</p>
+        <p>• You are my favorite person.</p>
+        <p>❤️ Du bist mein Lieblingsmensch.❤️</p>
+    </div>
+
+    <button onclick="showSurprise()">
+        ✨ Click For A Surprise ✨
+    </button>
+
+    <div id="surprise">
+        ❤️ Meine Liebe zu dir ist größer, als Worte jemals beschreiben könnten. ❤️
+        <br><br>
+        ❤️ Ich liebe dich! ❤️
+    </div>
+
+</div>
+
+<script>
+function showSurprise(){
+    document.getElementById("surprise").style.display = "block";
+}
+
+function createHeart(){
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (20 + Math.random() * 20) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 8000);
+}
+
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
